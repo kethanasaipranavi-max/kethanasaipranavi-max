@@ -13,7 +13,7 @@
   <a href="https://github.com/kethanasaipranavi-max">
     <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
   </a>
-  <a href="www.linkedin.com/in/kethana-sai-pranavi-5774ab363">
+  <a href="https://www.linkedin.com/in/kethana-sai-pranavi-5774ab363/?skipRedirect=true&contentTrackingId=jgW3l6biTFWaDUP1cUVZvg%3D%3D&viewName=premium-nav-upsell-text&upsellOrderOrigin=Tracking%3Av1%3Apremium_nav_upsell_text%3ANav%3AIn-Product">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
 </p>
