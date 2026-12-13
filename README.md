@@ -117,18 +117,6 @@ SQL practice projects covering database queries and programming exercises.
 🔗 [SQL Assignments](https://github.com/kethanasaipranavi-max/sql-assignment) | [SQL Programs](https://github.com/kethanasaipranavi-max/sql-programs)
 
 ---
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=kethanasaipranavi-max&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kethanasaipranavi-max&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
 ---
 
 ## 🔥 GitHub Contribution Streak
@@ -160,33 +148,6 @@ SQL practice projects covering database queries and programming exercises.
   <a href="www.linkedin.com/in/kethana-sai-pranavi-5774ab363">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
-</p>
-
----
----
-
-## 👀 Profile Visitors
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=kethanasaipranavi-max&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
-</p>
-
----
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=kethanasaipranavi-max&theme=tokyonight&no-frame=true&row=1&column=6" alt="GitHub Trophies" />
-</p>
-
----
----
-
-## 📈 GitHub Activity Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kethanasaipranavi-max&theme=tokyo-night&hide_border=true" width="100%" />
 </p>
 
 ---
@@ -233,15 +194,6 @@ I enjoy turning ideas into practical projects and exploring how technology can s
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kethanasaipranavi-max&theme=tokyonight" width="100%" />
-</p>
-
----
----
-
-## 🗣️ Languages I Use
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kethanasaipranavi-max&langs_count=8&layout=donut&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
